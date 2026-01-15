@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <title>Welcome To Foodiyee</title>
+    
+    <style>
+      /* Custom Styles */
+      body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .main-content {
+        flex: 1;
+      }
+
+      .jumbotron {
+        background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        color: white;
+        border-radius: 15px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+        margin: 50px auto;
+        max-width: 900px;
+        padding: 3rem 2rem;
+        animation: fadeIn 0.8s ease-in;
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(-20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .jumbotron h1 {
+        font-weight: bold;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        margin-bottom: 20px;
+      }
+
+      .jumbotron .lead {
+        font-size: 1.4rem;
+        margin-bottom: 30px;
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+      }
+
+      .btn-custom {
+        background: white;
+        color: #f5576c;
+        border: none;
+        padding: 15px 40px;
+        font-size: 1.1rem;
+        font-weight: 600;
+        border-radius: 50px;
+        margin: 10px;
+        transition: all 0.3s ease;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .btn-custom:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+        background: #fff;
+        color: #764ba2;
+      }
+
+      .btn-custom i {
+        font-size: 1.2rem;
+      }
+
+      .buttons-container {
+        margin-top: 30px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+      }
+
+      hr {
+        border-top: 2px solid rgba(255, 255, 255, 0.3);
+        margin: 30px 0;
+      }
+
+      /* Footer Styles */
+      footer {
+        background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+        color: white;
+        padding: 40px 0 20px;
+        margin-top: auto;
+      }
+
+      .footer-content {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      .footer-section {
+        margin-bottom: 30px;
+      }
+
+      .footer-section h5 {
+        font-weight: bold;
+        margin-bottom: 20px;
+        color: #f093fb;
+      }
+
+      .footer-section ul {
+        list-style: none;
+        padding: 0;
+      }
+
+      .footer-section ul li {
+        margin-bottom: 10px;
+      }
+
+      .footer-section ul li a {
+        color: rgba(255, 255, 255, 0.8);
+        text-decoration: none;
+        transition: color 0.3s ease;
+      }
+
+      .footer-section ul li a:hover {
+        color: #f093fb;
+      }
+
+      .social-icons {
+        display: flex;
+        gap: 15px;
+        margin-top: 15px;
+      }
+
+      .social-icons a {
+        color: white;
+        font-size: 1.5rem;
+        transition: all 0.3s ease;
+      }
+
+      .social-icons a:hover {
+        color: #f093fb;
+        transform: translateY(-3px);
+      }
+
+      .footer-bottom {
+        text-align: center;
+        padding-top: 20px;
+        margin-top: 30px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        color: rgba(255, 255, 255, 0.7);
+      }
+
+      /* Responsive Design */
+      @media (max-width: 768px) {
+        .jumbotron {
+          margin: 20px;
+          padding: 2rem 1.5rem;
+        }
+
+        .btn-custom {
+          padding: 12px 30px;
+          font-size: 1rem;
+          width: 100%;
+          max-width: 300px;
+        }
+
+        .buttons-container {
+          flex-direction: column;
+          align-items: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main-content">
+      <div class="container">
+        <div class="jumbotron">
+          <h1 class="display-4">🍕 Welcome To Foodiyee</h1>
+          <p class="lead">Your favorite meals, delivered fresh and fast! Order delicious food with just a few clicks.</p>
+          <hr class="my-4">
+          <p>Choose your role to get started:</p>
+          <div class="buttons-container">
+            <a class="btn btn-custom" href="/shop" role="button">
+              <i class="fas fa-user"></i> User
+            </a>
+            <a class="btn btn-custom" href="/admin" role="button">
+              <i class="fas fa-user-shield"></i> Admin
+            </a>
+            <a class="btn btn-custom" href="/employee" role="button">
+              <i class="fas fa-user-tie"></i> Employee
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <div class="row">
+          <div class="col-md-4 footer-section">
+            <h5><i class="fas fa-utensils"></i> Foodiyee</h5>
+            <p>Delivering happiness, one meal at a time. Fresh food, fast delivery, and exceptional service.</p>
+            <div class="social-icons">
+              <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+              <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            </div>
+          </div>
+          <div class="col-md-4 footer-section">
+            <h5>Quick Links</h5>
+            <ul>
+              <li><a href="#"><i class="fas fa-angle-right"></i> About Us</a></li>
+              <li><a href="#"><i class="fas fa-angle-right"></i> Menu</a></li>
+              <li><a href="#"><i class="fas fa-angle-right"></i> Contact</a></li>
+              <li><a href="#"><i class="fas fa-angle-right"></i> Privacy Policy</a></li>
+              <li><a href="#"><i class="fas fa-angle-right"></i> Terms & Conditions</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4 footer-section">
+            <h5>Contact Info</h5>
+            <ul>
+              <li><i class="fas fa-map-marker-alt"></i> 123 Food Street, Culinary City</li>
+              <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+              <li><i class="fas fa-envelope"></i> info@foodiyee.com</li>
+              <li><i class="fas fa-clock"></i> Mon-Sun: 9:00 AM - 11:00 PM</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 Foodiyee. All rights reserved. | Made with <i class="fas fa-heart" style="color: #f5576c;"></i> for food lovers</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+  </body>
+</html>
